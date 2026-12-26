@@ -1,0 +1,14 @@
+{
+  "storeCode": "A",
+  "items": [
+    {
+      "externalProductId": "A1",
+      "externalOptionId": "BK-M",
+      "sourceSkuCode": "P000001",
+      "name": "오버핏 셔츠",
+      "color": "BLACK",
+      "size": "M",
+      "barcode": "000123450001"
+    }
+  ]
+}

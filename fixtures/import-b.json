@@ -1,0 +1,41 @@
+{
+  "storeCode": "B",
+  "items": [
+    {
+      "externalProductId": "B1",
+      "externalOptionId": "BL-L",
+      "sourceSkuCode": "P000001",
+      "name": "와이드 데님",
+      "color": "BLUE",
+      "size": "L",
+      "barcode": "000123450002"
+    },
+    {
+      "externalProductId": "B2",
+      "externalOptionId": "IV-S",
+      "sourceSkuCode": "P000002",
+      "name": "코튼 니트",
+      "color": "IVORY",
+      "size": "S",
+      "barcode": "000123450003"
+    },
+    {
+      "externalProductId": "B3",
+      "externalOptionId": "GY-M",
+      "sourceSkuCode": "P000003",
+      "name": "니트 가디건",
+      "color": "GRAY",
+      "size": "M",
+      "barcode": "000123450001"
+    },
+    {
+      "externalProductId": "B4",
+      "externalOptionId": "BK-S",
+      "sourceSkuCode": "",
+      "name": "플리츠 스커트",
+      "color": "BLACK",
+      "size": "S",
+      "barcode": "000123450005"
+    }
+  ]
+}

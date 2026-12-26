@@ -1,0 +1,21 @@
+name: sku-bridge
+services:
+  mysql:
+    image: mysql:8.0.45@sha256:7a9d63525e8072408862dd62226440db869e745e37f36968b26e3ef03d6e9641
+    environment:
+      MYSQL_DATABASE: skubridge
+      MYSQL_USER: skubridge
+      MYSQL_PASSWORD: ${SKU_DB_PASSWORD:?Set SKU_DB_PASSWORD}
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+    command: ["--default-time-zone=+00:00", "--character-set-server=utf8mb4"]
+    ports:
+      - "127.0.0.1:3308:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", 'MYSQL_PWD="$$MYSQL_PASSWORD" mysql -h127.0.0.1 -uskubridge skubridge -e "SELECT 1"']
+      interval: 3s
+      timeout: 3s
+      retries: 30
+volumes:
+  mysql-data:

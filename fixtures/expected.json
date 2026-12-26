@@ -1,0 +1,52 @@
+{
+  "note": "예상값이며 실행 결과가 아님. A seed는 job 없이 삽입.",
+  "rows": [
+    {
+      "rowNo": 1,
+      "action": "AUTO_MAP",
+      "targetCode": "EC-B-dbf4b9b2fbaf5f63194f"
+    },
+    {
+      "rowNo": 2,
+      "action": "CREATE",
+      "targetCode": "P000002"
+    },
+    {
+      "rowNo": 3,
+      "action": "REVIEW",
+      "errorCode": "BARCODE_CONFLICT"
+    },
+    {
+      "rowNo": 4,
+      "action": "REVIEW",
+      "errorCode": "INVALID_FIELD"
+    }
+  ],
+  "dashboardAfterApply": {
+    "totalSkus": 3,
+    "appliedJobs": 1,
+    "appliedRows": 4,
+    "autoMappedRows": 1,
+    "openExceptions": 2,
+    "resolvedExceptions": 0,
+    "autoMappingRate": 25
+  },
+  "retryCorrection": {
+    "externalProductId": "B3",
+    "externalOptionId": "GY-M",
+    "sourceSkuCode": "P000003",
+    "name": "니트 가디건",
+    "color": "GRAY",
+    "size": "M",
+    "barcode": "000123450004"
+  },
+  "dashboardAfterRetry": {
+    "totalSkus": 4,
+    "appliedJobs": 1,
+    "appliedRows": 4,
+    "autoMappedRows": 1,
+    "openExceptions": 1,
+    "resolvedExceptions": 1,
+    "autoMappingRate": 25
+  }
+}
